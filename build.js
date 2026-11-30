@@ -2,7 +2,7 @@ import("assemblyscript/asc").then(async asc => {
   const { error, stderr } = await asc.main([
     "main.ts",
     "--baseDir", "assembly",
-    "--binaryFile", "../out/main.wasm",
+    "--outFile", "../out/main.wasm",
     "--importMemory",
     "--sourceMap",
     "--optimize",
